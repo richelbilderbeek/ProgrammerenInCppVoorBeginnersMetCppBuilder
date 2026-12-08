@@ -4,7 +4,7 @@
 site_name = "Programmeren in C++ voor beginners"
 site_url = "https://richelbilderbeek.github.io/ProgrammerenInCppVoorBeginnersMetCppBuilder/"
 repo_url = "https://github.com/richelbilderbeek/ProgrammerenInCppVoorBeginnersMetCppBuilder"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Welkom" = "index.md" }
